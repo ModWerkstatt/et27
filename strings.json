@@ -13,12 +13,12 @@
       "br427_ob_name" : "Class 427 turquoise/creme",
       "br427_ob_desc" : "During the last general inspection of the BR 427 at the Cannstatt repair works, the paint scheme was changed from purple to ocean blue-beige. The multiple units were taken out of service in 1985. Afterwards, they were parked at the Tübingen depot for some time before three of them were scrapped.",
 
-      "et27a" : "ET 27a",
-      "et27b" : "ET 27b",
-		"em27" : "EM 27",
-      "br427.1" : "Class 427.1",
-      "br427.4" : "Class 427.4",
-		"br827" : "Class 827"
+      "et27a_name" : "ET 27a",
+      "et27b_name" : "ET 27b",
+		"em27_name" : "EM 27",
+      "br427.1_name" : "Class 427.1",
+      "br427.4_name" : "Class 427.4",
+		"br827_name" : "Class 827"
 
 	},
 	"de": {
@@ -35,12 +35,12 @@
       "br427_ob_name" : "BR 427 ozeanblau/beige",
       "br427_ob_desc" : "Bei der letzten Hauptuntersuchung der BR 427 im Ausbesserungswerk Cannstatt wurde die Lackierung von purpurrot in ozeanblau-beige geändert. 1985 wurden die Triebzüge ausgemustert. Danach waren sie noch einige Zeit im Bw Tübingen abgestellt, ehe drei davon verschrottet wurden.",
 
-      "et27a" : "ET 27a",
-      "et27b" : "ET 27b",
-		"em27" : "EM 27",
-      "br427.1" : "BR 427.1",
-      "br427.4" : "BR 427.4",
-		"br827" : "BR 827"
+      "et27a_name" : "ET 27a",
+      "et27b_name" : "ET 27b",
+		"em27_name" : "EM 27",
+      "br427.1_name" : "BR 427.1",
+      "br427.4_name" : "BR 427.4",
+		"br827_name" : "BR 827"
 
 	}
 }
