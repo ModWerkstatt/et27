@@ -1472,15 +1472,15 @@ return {
 			},
 			emissions = { 
 				noise = { 
-					score = -1,
 					idle = -1,
 					power = -1,
+					score = -1,
 					speed = -1,
 				},
 				pollution = { 
-					score = -1,
 					idle = -1,
 					power = -1,
+					score = -1,
 					speed = -1,
 				},
 			},
@@ -1917,9 +1917,9 @@ return {
 									capacity = 148,
 									cargoTypeSet = { 
 										cargoClassesExcluded = { },
-										cargoClassesIncluded = { },
+										cargoClassesIncluded = { "PASSENGERS", },
 										cargoTypesExcluded = { },
-										cargoTypesIncluded = { "::/cargos/passengers/passengers.cargo", },
+										cargoTypesIncluded = { },
 									},
 									loadIndicator = "",
 									seats = { },
@@ -1994,6 +1994,7 @@ return {
 					},
 				},
 				filterTags = { },
+				comfortFactor = 0.4,
 				loadSpeed = 6,
 				transportModes = { "TRAIN", "ELECTRIC_TRAIN", },
 			},
